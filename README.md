@@ -1,4 +1,4 @@
-#  The Beauty Salon – Salon Booking System
+💈 The Beauty Salon – Salon Booking System
 
 <p align="center">
   <strong>A Web-Based Salon Appointment Booking and Management System</strong>
