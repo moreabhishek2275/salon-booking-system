@@ -3,8 +3,8 @@
 A Web-Based Salon Appointment Booking and Management System
 
 
-  Official Website : https://thebeautysalon.in/
-  GitHub Repository : https://github.com/moreabhishek2275/salon-booking-system
+  Official Website : https://thebeautysalon.in/ <br>
+  GitHub Repository : https://github.com/moreabhishek2275/salon-booking-system <br>
   Project Demo : https://salon-booking-system-green.vercel.app/
 
 
